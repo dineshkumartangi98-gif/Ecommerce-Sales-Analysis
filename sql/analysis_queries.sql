@@ -72,26 +72,3 @@ WHERE CustomerID IS NOT NULL
 GROUP BY CustomerID
 HAVING COUNT(DISTINCT InvoiceNo) > 1
 ORDER BY Total_Orders DESC;
-
-from sqlalchemy import create_engine
-import pandas as pd
-
-engine = create_engine(
-    "mysql+pymysql://username:password@localhost/ecommerce"
-)
-
--- database into pandas
-data = pd.read_sql(
-    "SELECT * FROM sales",
-    engine
-)
-
-print(data.head())
-
--- DataFrames to MySQL using Pandas:
-sales_df.to_sql(
-    name="sales",
-    con=engine,
-    if_exists="replace",
-    index=False
-)
