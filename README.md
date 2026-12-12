@@ -19,7 +19,6 @@ The project uses Python libraries and SQL to clean, process, analyze, and visual
 
 ## 3. Project Structure
 
-```text
 Ecommerce-Sales-Analysis/
 │
 ├── dataset/
@@ -30,7 +29,7 @@ Ecommerce-Sales-Analysis/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
-```
+
 
 ## 4. Project Workflow
 
@@ -56,9 +55,9 @@ Ecommerce-Sales-Analysis/
 
 Install the required libraries:
 
-```bash
+
 pip install -r requirements.txt
-```
+
 
 ## 7. Results
 
