@@ -78,17 +78,28 @@ This chart displays the top 10 countries based on sales revenue.
 
 
 
-7.3 Top 10 Products
+7.3 Top 10 Products Revenue comparision
 
 This chart displays the top 10 products based on revenue.
-![Top 10 Products](../visualizations/top_10_products.png)
+![Top 10 Products Revenue comparision](../visualizations/top_10_products.png)
 
 
+7.4 Distribution of order values
 
-7.4 Top Products
+This histogram shows how order totals are distributed across transactions
+![Distribution of order values](../visualizations/order_value_distribution.png)
 
-This chart provides another view of product performance.
-![Top Products](../visualizations/top_products.png)
+
+7.5 Quantity vs Revenue
+
+This scatter plot illustrates the relationship between item quantity and generated revenue
+![Quantity vs Revenue](../visualizations/quantity_vs_revenue.png)
+
+7.6 Correlation Heatmap
+
+This heatmap shows correlations among the main numerical variables in the dataset.
+![Correlation Heatmap](../visualizations/correlation_heatmap.png)
+
 
 ## 8. SQL Analysis
 
